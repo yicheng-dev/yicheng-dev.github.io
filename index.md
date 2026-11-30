@@ -12,13 +12,13 @@ Assistant Investigator at the AI Lab, NUS (Suzhou) Research Institute
 
 ## Bio
 
-I have obtained a B.Sc. degree and a M.Sc. degree from Nanjing University, both majoring in Computer Science and Technology. After graduation, I became a civil servant (police on network security) in Wuxi, later resigned and joined the industry. Since Jan 2024, I have been working in the AI Lab of NUSRI (Suzhou) and performs AI-related research and application development. My research interests include but are not limited to AI for Education and End-user Software.
+I have obtained a B.Sc. degree and a M.Sc. degree from Nanjing University, both majoring in Computer Science and Technology. After graduation, I became a civil servant (police on network security) in Wuxi, later resigned and joined the industry. Since Jan 2024, I have been working in the AI Lab of NUSRI (Suzhou) and performs AI-related research and application development.
 
 ## Work Experience
 
 - <img src="pic/nus.jpeg" style="zoom:0.6%;" /> **NUS (Suzhou) Research Institute** (Jan 2024 - ), Suzhou, China
   + Assistant Investigator@AI Lab
-  + Full-stack Development (React+Golang), AI Agent Development (LLM-based Question Generation, Grading, Q&A, Peer Learning, covering the entire teaching process), Testing, and Deployment of the AI4Edu Product [Coursemology Child](https://child.coursemology.cn).
+  + Full-stack Development, AI Agent Development, Testing, and Deployment of the AI4Edu Product [Coursemology Child](https://child.coursemology.cn), from traditional programming to Vibe Coding era.
 
 - <img src="pic/wx.jpeg" style="zoom:5%;" /> **Wuxi Public Security Bureau** (Aug 2023 - Dec 2023), Wuxi, China
   + Civil Servant (Police) & "Selected Graduates"
@@ -29,7 +29,7 @@ I have obtained a B.Sc. degree and a M.Sc. degree from Nanjing University, both 
 - <img src="pic/nju.jpeg" style="zoom:1.9%;" /> **Nanjing University** (Sep 2020 - Jun 2023), Nanjing, China
   + Received a M.Sc. Degree in Computer Science and Technology
   + [SPAR Group, Institute of Computer Software](https://ics.nju.edu.cn)
-  + Advisors: [Prof. Chang Xu](https://cs.nju.edu.cn/changxu/index.htm) and [Prof. Yanyan Jiang](https://ics.nju.edu.cn/~jyy/)
+  + Advisors: [Prof. Chang Xu](https://cs.nju.edu.cn/changxu/index.htm) and [Prof. Yanyan Jiang](https://jiangyy.github.io/)
 
 - <img src="pic/nju.jpeg" style="zoom:1.9%;" /> **Nanjing University** (Sep 2016 - Jun 2020), Nanjing, China
   + Received a B.Sc. Degree in Computer Science and Technology
@@ -86,4 +86,4 @@ I have obtained a B.Sc. degree and a M.Sc. degree from Nanjing University, both 
 - 🍳 Cooking
 - 📷 Photograph
 
-> Last Updated: Mar 19, 2026
+> Last Updated: Nov 30, 2026
