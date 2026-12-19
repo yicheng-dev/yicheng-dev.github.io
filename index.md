@@ -39,9 +39,10 @@ I have obtained a B.Sc. degree and a M.Sc. degree from Nanjing University, both 
 
 ## Pubs & Patents
 
-1. **Yicheng Huang**, Chang Xu, Yanyan Jiang, Huiyan Wang, and Da Li, "WARDER: Towards Effective Spreadsheet Defect Detection by Validity-based Cell Cluster Refinements", Journal of Systems and Software (JSS), Volume 167, 2020, 110615. <a href="https://doi.org/10.1016/j.jss.2020.110615">[web]</a> <a href="https://njubroccoli.github.io/publications/huang_2020_warder.pdf">[pdf]</a>
-2. Yanyan Jiang, **Yicheng Huang**, and Chang Xu, "A Method for Reverse Engineering of Spreadsheet Formula Calculation Rules", Chinese Patent, Patent No.: ZL2023103290575. Granted in 2026-03-17. (Implemented in Python)
-3. Chang Xu, Yanyan Jiang, **Yicheng Huang**, Qinlin Chen, and Fengmin Shi, "A Method for Synthesizing and Detecting Spreadsheet Formula Errors Based on Video Dynamic Analysis", Chinese Patent, Patent No.: ZL2019113070147. Granted in 2023-04-25. (Implemented in Java/Android)
+1. Peili Gao, **Yicheng Huang**, Chang Xu, Xiaoxing Ma, and Yanyan Jiang, "Everything You Always Wanted to Know About Spreadsheet Input Typecasting but Were Afraid to Ask", Proceedings of the ACM SIGPLAN Conference on Object-Oriented Programming Systems, Languages, and Applications (OOPSLA 2027), Accepted.
+2. **Yicheng Huang**, Chang Xu, Yanyan Jiang, Huiyan Wang, and Da Li, "WARDER: Towards Effective Spreadsheet Defect Detection by Validity-based Cell Cluster Refinements", Journal of Systems and Software (JSS), Volume 167, 2020, 110615. <a href="https://doi.org/10.1016/j.jss.2020.110615">[web]</a> <a href="https://njubroccoli.github.io/publications/huang_2020_warder.pdf">[pdf]</a>
+3. Yanyan Jiang, **Yicheng Huang**, and Chang Xu, "A Method for Reverse Engineering of Spreadsheet Formula Calculation Rules", Chinese Patent, Patent No.: ZL2023103290575. Granted in 2026-03-17. (Implemented in Python)
+4. Chang Xu, Yanyan Jiang, **Yicheng Huang**, Qinlin Chen, and Fengmin Shi, "A Method for Synthesizing and Detecting Spreadsheet Formula Errors Based on Video Dynamic Analysis", Chinese Patent, Patent No.: ZL2019113070147. Granted in 2023-04-25. (Implemented in Java/Android)
 
 <!-- ## Projects
 
@@ -86,4 +87,4 @@ I have obtained a B.Sc. degree and a M.Sc. degree from Nanjing University, both 
 - 🍳 Cooking
 - 📷 Photograph
 
-> Last Updated: Nov 30, 2026
+> Last Updated: Dec 19, 2026

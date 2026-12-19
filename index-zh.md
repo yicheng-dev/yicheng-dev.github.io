@@ -41,9 +41,10 @@
 
 ## 论文与专利
 
-1. **Yicheng Huang**，Chang Xu，Yanyan Jiang，Huiyan Wang，Da Li，"WARDER: Towards Effective Spreadsheet Defect Detection by Validity-based Cell Cluster Refinements", Journal of Systems and Software (JSS), Volume 167, 2020, 110615. <a href="https://doi.org/10.1016/j.jss.2020.110615">[网页]</a> <a href="https://njubroccoli.github.io/publications/huang_2020_warder.pdf">[PDF]</a> (Java实现)
-2. 蒋炎岩，**黄奕诚**，许畅. 一种电子表格公式计算规则逆向工程方法. 发明专利，专利号: ZL2023103290575. 授权公告日: 2026.03.17. (Python实现)
-3. 许畅，蒋炎岩，**黄奕诚**，陈钦霖，石丰民. 基于视频动态分析的电子表格公式合成与错误检测方法. 发明专利，专利号: ZL2019113070147. 授权公告日: 2023.04.25. (Java/Android实现)
+1. Peili Gao, **Yicheng Huang**, Chang Xu, Xiaoxing Ma, and Yanyan Jiang, "Everything You Always Wanted to Know About Spreadsheet Input Typecasting but Were Afraid to Ask", Proceedings of the ACM SIGPLAN Conference on Object-Oriented Programming Systems, Languages, and Applications (OOPSLA 2027), Accepted.
+2. **Yicheng Huang**，Chang Xu, Yanyan Jiang, Huiyan Wang, and Da Li, "WARDER: Towards Effective Spreadsheet Defect Detection by Validity-based Cell Cluster Refinements", Journal of Systems and Software (JSS), Volume 167, 2020, 110615. <a href="https://doi.org/10.1016/j.jss.2020.110615">[web]</a> <a href="https://njubroccoli.github.io/publications/huang_2020_warder.pdf">[PDF]</a>
+3. 蒋炎岩，**黄奕诚**，许畅. 一种电子表格公式计算规则逆向工程方法. 发明专利，专利号: ZL2023103290575. 授权公告日: 2026.03.17.
+4. 许畅，蒋炎岩，**黄奕诚**，陈钦霖，石丰民. 基于视频动态分析的电子表格公式合成与错误检测方法. 发明专利，专利号: ZL2019113070147. 授权公告日: 2023.04.25.
 
 <!-- ## 项目
 
@@ -88,4 +89,4 @@
 - 🍳 烹饪
 - 📷 摄影
 
->更新时间：2026年11月30日
+>更新时间：2026年12月19日
